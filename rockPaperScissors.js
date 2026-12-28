@@ -1,7 +1,6 @@
 function getComputerChoice() {
     let random = Math.floor(Math.random() * 3);
     let computerChoice = "";
-    // console.log(random);
 
     if (random === 0) {
         computerChoice = "rock";
