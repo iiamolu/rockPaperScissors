@@ -27,6 +27,7 @@ function playGame() {
 
     function playRound(humanChoice, computerChoice) {
         humanChoice = humanChoice.toLowerCase();
+        console.log("The computer chose: " + computerChoice);
 
         if (humanChoice === computerChoice) {
             console.log("It's a tie!");
