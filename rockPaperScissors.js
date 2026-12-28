@@ -19,8 +19,7 @@ function getHumanChoice() {
     return humanChoice;
 }
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
+
 
 function playGame() {
     let humanScore = 0;
@@ -28,7 +27,6 @@ function playGame() {
 
     function playRound(humanChoice, computerChoice) {
         humanChoice = humanChoice.toLowerCase();
-        // let winner = "";
 
         if (humanChoice === computerChoice) {
             console.log("It's a tie!");
@@ -53,5 +51,20 @@ function playGame() {
         }
     }
 
-    playRound(humanSelection, computerSelection);
+    for (let i = 1; i <= 5; i++) {
+        // Generate choices for each round
+        const humanSelection = getHumanChoice();
+        const computerSelection = getComputerChoice();
+        playRound(humanSelection, computerSelection);
+    }
+
+    if (humanScore > computerScore) {
+        console.log("User wins!");
+    } else if (humanScore < computerScore) {
+        console.log("Computer wins!");
+    } else if (humanScore === computerScore) {
+        console.log("It's a tie!");
+    }
 }
+
+playGame();
